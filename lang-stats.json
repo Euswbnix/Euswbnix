@@ -1,0 +1,142 @@
+{
+  "owner": "Euswbnix",
+  "repos": 43,
+  "private_repos": 28,
+  "total_bytes": 83071075,
+  "items": [
+    {
+      "name": "Rust",
+      "pct": 22.778382246768807,
+      "bytes": 18922247,
+      "repos": 2,
+      "private": 1,
+      "color": "#dea584"
+    },
+    {
+      "name": "Python",
+      "pct": 15.860023479893574,
+      "bytes": 13175092,
+      "repos": 30,
+      "private": 21,
+      "color": "#3572A5"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 15.116189359533388,
+      "bytes": 12557181,
+      "repos": 13,
+      "private": 11,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "Java",
+      "pct": 15.089803520659869,
+      "bytes": 12535262,
+      "repos": 7,
+      "private": 6,
+      "color": "#b07219"
+    },
+    {
+      "name": "TypeScript",
+      "pct": 7.750934967436018,
+      "bytes": 6438785,
+      "repos": 4,
+      "private": 3,
+      "color": "#3178c6"
+    },
+    {
+      "name": "Swift",
+      "pct": 7.716121405675802,
+      "bytes": 6409865,
+      "repos": 4,
+      "private": 2,
+      "color": "#F05138"
+    },
+    {
+      "name": "Shell",
+      "pct": 7.1834377970912255,
+      "bytes": 5967359,
+      "repos": 19,
+      "private": 16,
+      "color": "#89e051"
+    },
+    {
+      "name": "Vue",
+      "pct": 4.3614061813934635,
+      "bytes": 3623067,
+      "repos": 6,
+      "private": 6,
+      "color": "#41b883"
+    },
+    {
+      "name": "C#",
+      "pct": 1.316703798524336,
+      "bytes": 1093800,
+      "repos": 3,
+      "private": 3,
+      "color": "#7355dd"
+    },
+    {
+      "name": "TeX",
+      "pct": 1.165194985137727,
+      "bytes": 967940,
+      "repos": 5,
+      "private": 4,
+      "color": "#3D6117"
+    },
+    {
+      "name": "Other",
+      "pct": 1.6618022578857923,
+      "bytes": 1380477,
+      "color": "#8b949e",
+      "repos": null,
+      "private": null,
+      "members": [
+        [
+          "PLpgSQL",
+          0.6282295010627947
+        ],
+        [
+          "HTML",
+          0.49960952112392915
+        ],
+        [
+          "CSS",
+          0.4043874477367724
+        ],
+        [
+          "R",
+          0.05506128336487761
+        ],
+        [
+          "Dockerfile",
+          0.03572362582282702
+        ],
+        [
+          "Makefile",
+          0.018497413209110393
+        ],
+        [
+          "PHP",
+          0.006337946150329702
+        ],
+        [
+          "Batchfile",
+          0.004653846119121487
+        ],
+        [
+          "SCSS",
+          0.003908701073147301
+        ],
+        [
+          "NSIS",
+          0.0028975187813568078
+        ],
+        [
+          "Metal",
+          0.0024954534415258262
+        ]
+      ]
+    }
+  ]
+}
